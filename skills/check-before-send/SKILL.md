@@ -48,6 +48,7 @@ Otherwise:
 3. worth a check: "$97/mo" → the pricing doc you shared says $47/mo. Which is right?
 ```
 
+- List problems only. Don't list things you checked that turned out fine (a correct date, a name spelled right).
 - Quote the exact words from the message, just enough to find them.
 - One short reason per item.
 - Then give the **fixed version** with only those swaps made, and every other character left exactly as they wrote it. Leave "worth a check" items unchanged unless they confirm.
