@@ -1,0 +1,8 @@
+{
+  "name": "write-like-you",
+  "version": "1.0.0",
+  "description": "Two skills for using AI on team messages without losing your voice: find-your-voice learns how you write and drafts like you, check-before-send catches typos and wrong facts without touching your style.",
+  "author": { "name": "Zak Konanz" },
+  "license": "MIT",
+  "keywords": ["writing", "voice", "proofreading", "slack", "email", "culture"]
+}

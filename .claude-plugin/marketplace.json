@@ -1,0 +1,12 @@
+{
+  "name": "write-like-you",
+  "description": "Write like you, with AI's help.",
+  "owner": { "name": "Zak Konanz" },
+  "plugins": [
+    {
+      "name": "write-like-you",
+      "source": "./",
+      "description": "find-your-voice + check-before-send: AI drafts that sound like you, and a proofreader that leaves your style alone."
+    }
+  ]
+}
